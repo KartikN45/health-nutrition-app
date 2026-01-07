@@ -8,12 +8,20 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+<<<<<<< HEAD
 import 'package:meal_plan/main.dart';
+=======
+import 'package:health_nutrition_app/main.dart';
+>>>>>>> 985afafb4faf6b9f34788ef6a93f76aeaef30cb3
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
+<<<<<<< HEAD
     await tester.pumpWidget(const MyNutritionCoachApp());
+=======
+    await tester.pumpWidget(const MyApp());
+>>>>>>> 985afafb4faf6b9f34788ef6a93f76aeaef30cb3
 
     // Verify that our counter starts at 0.
     expect(find.text('0'), findsOneWidget);

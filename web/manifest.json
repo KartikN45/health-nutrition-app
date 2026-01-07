@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "meal_plan",
     "short_name": "meal_plan",
+=======
+    "name": "health_nutrition_app",
+    "short_name": "health_nutrition_app",
+>>>>>>> 985afafb4faf6b9f34788ef6a93f76aeaef30cb3
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

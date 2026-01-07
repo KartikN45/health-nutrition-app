@@ -6,9 +6,15 @@ plugins {
 }
 
 android {
+<<<<<<< HEAD
     namespace = "com.example.meal_plan"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = "27.0.12077973"
+=======
+    namespace = "com.example.health_nutrition_app"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
+>>>>>>> 985afafb4faf6b9f34788ef6a93f76aeaef30cb3
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -21,7 +27,11 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+<<<<<<< HEAD
         applicationId = "com.example.meal_plan"
+=======
+        applicationId = "com.example.health_nutrition_app"
+>>>>>>> 985afafb4faf6b9f34788ef6a93f76aeaef30cb3
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

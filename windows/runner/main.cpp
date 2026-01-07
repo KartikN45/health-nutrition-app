@@ -27,7 +27,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   FlutterWindow window(project);
   Win32Window::Point origin(10, 10);
   Win32Window::Size size(1280, 720);
+<<<<<<< HEAD
   if (!window.Create(L"meal_plan", origin, size)) {
+=======
+  if (!window.Create(L"health_nutrition_app", origin, size)) {
+>>>>>>> 985afafb4faf6b9f34788ef6a93f76aeaef30cb3
     return EXIT_FAILURE;
   }
   window.SetQuitOnClose(true);

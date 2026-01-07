@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="meal_plan"
+=======
+        android:label="health_nutrition_app"
+>>>>>>> 985afafb4faf6b9f34788ef6a93f76aeaef30cb3
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

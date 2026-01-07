@@ -5,7 +5,11 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
+<<<<<<< HEAD
 	<string>Meal Plan</string>
+=======
+	<string>Health Nutrition App</string>
+>>>>>>> 985afafb4faf6b9f34788ef6a93f76aeaef30cb3
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -13,7 +17,11 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
+<<<<<<< HEAD
 	<string>meal_plan</string>
+=======
+	<string>health_nutrition_app</string>
+>>>>>>> 985afafb4faf6b9f34788ef6a93f76aeaef30cb3
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>

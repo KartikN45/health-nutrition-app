@@ -90,12 +90,21 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
+<<<<<<< HEAD
             VALUE "FileDescription", "meal_plan" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "meal_plan" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
             VALUE "OriginalFilename", "meal_plan.exe" "\0"
             VALUE "ProductName", "meal_plan" "\0"
+=======
+            VALUE "FileDescription", "health_nutrition_app" "\0"
+            VALUE "FileVersion", VERSION_AS_STRING "\0"
+            VALUE "InternalName", "health_nutrition_app" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
+            VALUE "OriginalFilename", "health_nutrition_app.exe" "\0"
+            VALUE "ProductName", "health_nutrition_app" "\0"
+>>>>>>> 985afafb4faf6b9f34788ef6a93f76aeaef30cb3
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
